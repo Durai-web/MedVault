@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.durai_web.medvault",
+        "sha256_cert_fingerprints": ["5A:76:B3:67:79:35:C8:D2:D4:16:63:FB:2E:CF:85:D8:C0:8D:4F:8B:D2:89:93:C6:94:BA:55:95:6F:D8:54:21"]
+      }
+    }]
 
